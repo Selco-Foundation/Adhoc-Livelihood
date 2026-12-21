@@ -5,7 +5,7 @@ on:
     branches:
       - main
     paths:
-      - plugins/full_export/*
+      - plugins/**
   workflow_dispatch:
 
 env:
@@ -46,6 +46,10 @@ jobs:
 
       - name: Build Kibana plugin
         working-directory: plugins/vendor_open_ticket_summary
+        run: yarn build --kibana-version 8.11.3
+
+      - name: Build Kibana plugin
+        working-directory: plugins/end_user_asset_mapping
         run: yarn build --kibana-version 8.11.3
 
       - name: Login to Docker Hub
