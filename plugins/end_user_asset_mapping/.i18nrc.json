@@ -1,0 +1,7 @@
+{
+  "prefix": "endUserAssetMapping",
+  "paths": {
+    "endUserAssetMapping": "."
+  },
+  "translations": ["translations/ja-JP.json"]
+}
